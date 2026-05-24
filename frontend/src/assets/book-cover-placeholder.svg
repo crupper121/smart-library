@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" role="img" aria-label="Book cover placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbeafe" />
+      <stop offset="100%" stop-color="#e0e7ff" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" rx="28" fill="url(#bg)" />
+  <rect x="56" y="68" width="288" height="464" rx="20" fill="#ffffff" opacity="0.82" />
+  <path d="M118 122h164a12 12 0 0 1 12 12v10H106v-10a12 12 0 0 1 12-12Z" fill="#c7d2fe" />
+  <rect x="106" y="156" width="188" height="16" rx="8" fill="#93c5fd" />
+  <rect x="106" y="190" width="132" height="16" rx="8" fill="#bfdbfe" />
+  <rect x="106" y="236" width="188" height="18" rx="9" fill="#e5e7eb" />
+  <rect x="106" y="270" width="160" height="18" rx="9" fill="#e5e7eb" />
+  <rect x="106" y="304" width="180" height="18" rx="9" fill="#e5e7eb" />
+  <circle cx="200" cy="434" r="68" fill="#eff6ff" />
+  <path d="M200 386c-10 0-18 8-18 18v48h-18l36 36 36-36h-18v-48c0-10-8-18-18-18Z" fill="#3b82f6" />
+</svg>
